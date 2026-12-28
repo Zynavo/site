@@ -145,6 +145,27 @@ h3 { font-size: 1.25rem; margin: 0; }
 .btn:hover { background: var(--accent-hot); text-decoration: none; }
 .btn:active { background: var(--accent-press); }
 
+.hero-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.android-download {
+  gap: 10px;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid #686868;
+}
+.android-download svg { color: var(--accent-hot); flex: none; }
+.android-download:hover { background: var(--card-2); border-color: var(--accent-hot); }
+.android-download:active { background: var(--line); }
+#android-info { margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+.os .android-download { margin-top: 12px; }
+@media (max-width: 600px) {
+  .hero-actions { grid-template-columns: 1fr; width: min(100%, 320px); }
+  .android-download { padding-inline: 14px; }
+}
+
 .horizon {
   /* Верх картинки — пустое небо. Поднимаем линию к кнопке, небо делаем прозрачным. */
   margin-top: -9%;

@@ -1,0 +1,8 @@
+{
+  "package": "com.solvpn.app.pilot",
+  "versionCode": 15,
+  "versionName": "0.4.8",
+  "ru": "В уведомлении видны скорость и объём трафика. Добавлены обновление геобаз, правила локальной сети и перезапуск текущего города. Удаление подписки перенесено в настройки.",
+  "en": "Live speeds and totals in notifications, routing data updates, local network controls and restart for the current city. Subscription removal moved to Settings.",
+  "sha256": "fbb0a8d0f83b217eba40196cf5ce0a9f6721baba999a2880fb1dfc19754a0060"
+}

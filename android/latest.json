@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 15,
-  "versionName": "0.4.8",
-  "ru": "В уведомлении видны скорость и объём трафика. Добавлены обновление геобаз, правила локальной сети и перезапуск текущего города. Удаление подписки перенесено в настройки.",
-  "en": "Live speeds and totals in notifications, routing data updates, local network controls and restart for the current city. Subscription removal moved to Settings.",
-  "sha256": "fbb0a8d0f83b217eba40196cf5ce0a9f6721baba999a2880fb1dfc19754a0060"
+  "versionCode": 16,
+  "versionName": "0.4.9",
+  "ru": "Над городами появился блок SOL VPN с расходом трафика и сроком подписки. Кнопка теперь называется «Тест подключения». При новой установке включены показ скорости и трафика и автоподключение после перезагрузки телефона. При обновлении ваши настройки сохранятся.",
+  "en": "See data usage and the subscription expiry above the server list. The test button now reads “Connection test”. New installations show traffic and speed and enable automatic connection after device restart. Updating preserves your settings.",
+  "sha256": "3728de3e1d9334d812ee49b50b7b368ff4cc8373564f3b0fbb14e1261da9c5d3"
 }

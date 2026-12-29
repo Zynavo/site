@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 16,
-  "versionName": "0.4.9",
-  "ru": "Над городами появился блок SOL VPN с расходом трафика и сроком подписки. Кнопка теперь называется «Тест подключения». При новой установке включены показ скорости и трафика и автоподключение после перезагрузки телефона. При обновлении ваши настройки сохранятся.",
-  "en": "See data usage and the subscription expiry above the server list. The test button now reads “Connection test”. New installations show traffic and speed and enable automatic connection after device restart. Updating preserves your settings.",
-  "sha256": "3728de3e1d9334d812ee49b50b7b368ff4cc8373564f3b0fbb14e1261da9c5d3"
+  "versionCode": 17,
+  "versionName": "0.4.10",
+  "ru": "Исправили ложное «Восстановление» при работающем VPN. Если контрольные адреса временно недоступны, SOL учитывает данные, полученные через текущий туннель. При смене сети проверка начинается заново.",
+  "en": "Fixed false Reconnecting status while the VPN is working. If connectivity checks fail, SOL considers recent data received through the current tunnel. Switching networks resets the check.",
+  "sha256": "403c324b1bc9f477245b30f106e8e836e3c4ac3c056d459aefba3c4697b344e3"
 }

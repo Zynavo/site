@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 22,
-  "versionName": "0.4.15",
-  "ru": "Профиль VLESS можно переименовать и обновить новым QR-кодом или ссылкой. Для личного профиля доступна подсказка с флагом. Сохраняются выбранный город, закрепление и другие подписки.",
-  "en": "Rename a VLESS profile or update it from a new QR code or link. Choose a suggested name with a flag. Your city selection, pins and other subscriptions stay in place.",
-  "sha256": "80d7e587ee10c0a3de6e49e43b91869642392a6bbcaf039b0c33186ac96497a5"
+  "versionCode": 23,
+  "versionName": "0.4.16",
+  "ru": "Названия подписок остаются в одну строку. На узких экранах и при крупном шрифте кнопки перемещаются ниже. Адаптированы настройки, показатели трафика и добавление подписки.",
+  "en": "Subscription names stay on one line. Controls move below the name on narrow screens or with larger text. Settings, traffic counters and the import form adapt to the available space.",
+  "sha256": "ce2a3e5601c9dee61e124ab32647787117a6548fa05aa8cffe24a74e02500fca"
 }

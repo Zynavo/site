@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 24,
-  "versionName": "0.4.17",
-  "ru": "Кнопки профиля остаются рядом с названием. Перезапуск, тест подключения и добавление подписки всегда в одном ряду. На узких экранах подписи становятся короче. Показ ссылки доступен по значку глаза в поле ввода.",
-  "en": "Profile controls stay beside the name. Restart, connection test and add stay in one row. Short labels are used on narrow screens. Tap the eye in the input field to show the link.",
-  "sha256": "122419625f368d081dd52ae2122737ac13059ec495dfb564f38c2a4334cbe1d7"
+  "versionCode": 25,
+  "versionName": "0.4.18",
+  "ru": "С главного экрана убрана кнопка «Обновить подписку напрямую». Обычное обновление профиля осталось на месте.",
+  "en": "Removed the direct subscription refresh button from the home screen. Regular profile refresh is unchanged.",
+  "sha256": "34eea38fe4e48b3385409f68beec6d89e30733faab72374da8aa350383d25b7e"
 }

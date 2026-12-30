@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 17,
-  "versionName": "0.4.10",
-  "ru": "Исправили ложное «Восстановление» при работающем VPN. Если контрольные адреса временно недоступны, SOL учитывает данные, полученные через текущий туннель. При смене сети проверка начинается заново.",
-  "en": "Fixed false Reconnecting status while the VPN is working. If connectivity checks fail, SOL considers recent data received through the current tunnel. Switching networks resets the check.",
-  "sha256": "403c324b1bc9f477245b30f106e8e836e3c4ac3c056d459aefba3c4697b344e3"
+  "versionCode": 20,
+  "versionName": "0.4.13",
+  "ru": "Несколько подписок на одном экране. Добавляйте их через «+», закрепляйте, обновляйте и удаляйте по отдельности. Можно поделиться ссылкой или QR-кодом. Добавлена заставка, уточнены подсказки при отказе в разрешении VPN и результаты тестирования соединения.",
+  "en": "Add multiple subscriptions with +. Pin, refresh or remove each one separately and share a link or QR code. New launch animation, clearer VPN permission guidance and more informative connection test results.",
+  "sha256": "05452115e7cf9e87d164b878326251a38df0f3766b97129b83cd638df19d6142"
 }

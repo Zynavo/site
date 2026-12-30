@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 25,
-  "versionName": "0.4.18",
-  "ru": "С главного экрана убрана кнопка «Обновить подписку напрямую». Обычное обновление профиля осталось на месте.",
-  "en": "Removed the direct subscription refresh button from the home screen. Regular profile refresh is unchanged.",
-  "sha256": "34eea38fe4e48b3385409f68beec6d89e30733faab72374da8aa350383d25b7e"
+  "versionCode": 26,
+  "versionName": "0.4.19",
+  "ru": "Обновлена только заставка. Логотип и слоган плавно проявляются вместе с восходом. Слоган чуть крупнее и ближе к солнцу. Восход длится 1,65 секунды, финальная пауза — 0,8 секунды.",
+  "en": "Only the start animation has changed. The logo and tagline fade in with the sunrise. The tagline is slightly larger and closer to the sun. The sunrise lasts 1.65 seconds and the final frame holds for 0.8 seconds.",
+  "sha256": "ec5b5fe03460424aa6ce8f0ff564e0010ed1c43b52dbdf08b3b61d2f2a061b3d"
 }

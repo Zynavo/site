@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 21,
-  "versionName": "0.4.14",
-  "ru": "Добавляйте отдельный профиль VLESS XHTTP Reality по ссылке или QR рядом с основной подпиской. Перед сохранением можно изменить название. Экспорт в URL и QR сохраняет новое имя.",
-  "en": "Add a single VLESS XHTTP Reality profile by link or QR alongside your subscription. Choose its name before saving. URL and QR exports keep the new name.",
-  "sha256": "53f6c5f82a197f9a04327265fb9df0466a3046bb3be9808065db039d90d83528"
+  "versionCode": 22,
+  "versionName": "0.4.15",
+  "ru": "Профиль VLESS можно переименовать и обновить новым QR-кодом или ссылкой. Для личного профиля доступна подсказка с флагом. Сохраняются выбранный город, закрепление и другие подписки.",
+  "en": "Rename a VLESS profile or update it from a new QR code or link. Choose a suggested name with a flag. Your city selection, pins and other subscriptions stay in place.",
+  "sha256": "80d7e587ee10c0a3de6e49e43b91869642392a6bbcaf039b0c33186ac96497a5"
 }

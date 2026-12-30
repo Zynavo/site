@@ -1,8 +1,8 @@
 {
   "package": "com.solvpn.app.pilot",
-  "versionCode": 20,
-  "versionName": "0.4.13",
-  "ru": "Несколько подписок на одном экране. Добавляйте их через «+», закрепляйте, обновляйте и удаляйте по отдельности. Можно поделиться ссылкой или QR-кодом. Добавлена заставка, уточнены подсказки при отказе в разрешении VPN и результаты тестирования соединения.",
-  "en": "Add multiple subscriptions with +. Pin, refresh or remove each one separately and share a link or QR code. New launch animation, clearer VPN permission guidance and more informative connection test results.",
-  "sha256": "05452115e7cf9e87d164b878326251a38df0f3766b97129b83cd638df19d6142"
+  "versionCode": 21,
+  "versionName": "0.4.14",
+  "ru": "Добавляйте отдельный профиль VLESS XHTTP Reality по ссылке или QR рядом с основной подпиской. Перед сохранением можно изменить название. Экспорт в URL и QR сохраняет новое имя.",
+  "en": "Add a single VLESS XHTTP Reality profile by link or QR alongside your subscription. Choose its name before saving. URL and QR exports keep the new name.",
+  "sha256": "53f6c5f82a197f9a04327265fb9df0466a3046bb3be9808065db039d90d83528"
 }

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SOL VPN для Windows — тестовая версия 0.1.0</title>
+  <link rel="icon" href="assets/sol-vpn-shield.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css?v=20261228-android">
+  <style>
+    .page .wrap { max-width: 42rem; }
+    .page h1 { max-width: none; font-size: clamp(2rem, 5vw, 3.75rem); text-wrap: balance; }
+    .page .lede { color: var(--ink); margin-bottom: 20px; }
+    .page .btn { margin-top: 6px; gap: 12px; }
+    .page .steps { margin-top: 10px; }
+    .page .steps p { overflow-wrap: anywhere; }
+    .page details { max-width: 38rem; margin-top: 8px; border: 0; }
+    .page summary { display: list-item; min-height: 44px; padding: 10px 0; font-size: 15px; color: var(--muted); cursor: pointer; }
+    .page summary::after { content: none; }
+    .page summary:hover { color: var(--ink); }
+    .page code { overflow-wrap: anywhere; user-select: all; font-size: .92rem; }
+    @media (max-width: 500px) { .page { padding-top: 20px; } .page .btn { width: 100%; padding-inline: 8px; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="index.html#start" aria-label="SOL VPN — главная">
+        <img src="assets/sol-vpn-shield.png" alt="" width="28" height="32">
+        <span class="brand-name"><span class="brand-sol">SOL</span> <span class="brand-vpn">VPN</span></span>
+      </a>
+      <nav class="nav" aria-label="Разделы"><a href="index.html#start">На главную</a></nav>
+    </div>
+  </header>
+  <main class="page">
+    <div class="wrap">
+      <h1>SOL VPN для Windows</h1>
+      <p class="lede">Тестовая версия 0.1.0 для Windows 10 и 11 (x64)</p>
+      <p id="warning">Сборка без подписи издателя. На Windows её ещё не проверяли. Используйте отдельный компьютер. Если Windows блокирует запуск, остановитесь и оставьте защиту включённой.</p>
+      <a class="btn" href="windows/SOL-VPN-Windows-0.1.0-Test.zip" download aria-describedby="warning">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        Скачать ZIP · 69,4 МБ
+      </a>
+      <details>
+        <summary>Контрольная сумма SHA-256</summary>
+        <code>212de6b306307f947a475e50ab181e30c549307f217d462d51bf93144d700073</code>
+      </details>
+      <h2>Первая проверка без подключения</h2>
+      <ol class="steps">
+        <li><span aria-hidden="true">1</span><div><strong>Распакуйте весь архив</strong><p>Выберите новую папку на компьютере. Для Windows 10 нужна версия 2004 или новее.</p></div></li>
+        <li><span aria-hidden="true">2</span><div><strong>Откройте CHECK.cmd</strong><p>Проверка работает без подписки и не меняет настройки сети. VPN включать не нужно.</p></div></li>
+        <li><span aria-hidden="true">3</span><div><strong>Посмотрите результат</strong><p>Если везде OK, сообщите об этом. При ошибке достаточно названия строки с FAIL. Не присылайте ссылку подписки, QR-код или файлы профиля.</p></div></li>
+      </ol>
+    </div>
+  </main>
+</body>
+</html>
